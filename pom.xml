@@ -18,6 +18,8 @@
 
     <scm>
         <url>https://github.com/tinystruct/tinystruct-workflow</url>
+        <connection>scm:git:https://github.com/tinystruct/tinystruct-workflow.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/tinystruct/tinystruct-workflow.git</developerConnection>
     </scm>
 
     <developers>
